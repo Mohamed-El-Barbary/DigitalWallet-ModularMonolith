@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Modules.Common.Domain\Modules.Common.Domain.csproj" />
+  </ItemGroup>
+
 </Project>
